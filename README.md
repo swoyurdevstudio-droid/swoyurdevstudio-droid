@@ -362,7 +362,7 @@ Let's turn ideas into digital experiences.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=footer&color=0:06b6d4,40:7c3aed,100:08080f&text=THE%20FUTURE%20IS%20UNWRITTEN.&fontSize=27&fontColor=ffffff&fontAlignY=70&animation=twinkling" />
 
 <div align="center">
-[28-12-2026 12:39] 𝑺𝒘𝒐𝒚𝒖𝒓 | 𝑹𝒆𝒄𝒐𝒗𝒆𝒓𝒊𝒆𝒔 & 𝑽𝒆𝒓𝒊𝒇𝒊𝒄𝒂𝒕𝒊𝒐𝒏: <sub>DESIGNED AROUND CREATIVITY & TECHNOLOGY</sub>
+<sub>DESIGNED AROUND CREATIVITY & TECHNOLOGY</sub>
 
 <br/>
 
