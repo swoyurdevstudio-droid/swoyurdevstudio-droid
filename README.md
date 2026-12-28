@@ -362,6 +362,24 @@ Let's turn ideas into digital experiences.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=footer&color=0:06b6d4,40:7c3aed,100:08080f&text=THE%20FUTURE%20IS%20UNWRITTEN.&fontSize=27&fontColor=ffffff&fontAlignY=70&animation=twinkling" />
 
 <div align="center">
+  <br/>
+
+## CONTRIBUTION UNIVERSE
+
+<div align="center">
+
+<img width="100%"
+src="https://raw.githubusercontent.com/swoyurdevstudio-droid/swoyurdevstudio-droid/output/github-contribution-grid-snake-dark.svg" />
+
+<br/>
+
+<sub>EVERY CONTRIBUTION COUNTS.</sub>
+
+<br/>
+
+KEEP BUILDING. KEEP EVOLVING.
+
+</div>
 <sub>DESIGNED AROUND CREATIVITY & TECHNOLOGY</sub>
 
 <br/>
